@@ -1,0 +1,1 @@
+Start -> Catalog Item -> Manager Approval -> HR Approval -> IT Asset -> Email -> Complete

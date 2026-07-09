@@ -1,0 +1,1 @@
+Architecture: User -> Service Portal -> Flow Designer -> HR Approval -> IT Tasks -> Notifications -> Dashboard
